@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+
+# Blender backups
+*.blend1
+*.blend2
+
+# Generated renders and video outputs
+renders/
+*.mp4
+
+# Non-CAD render, video, b-roll, and diagram scripts
+scripts/render_*.py
+scripts/post_*.py
+scripts/assemble_broll.py
+scripts/generate_broll_tech.py
+scripts/generate_cfd_slice.py
+scripts/compose_exploded_blueprint.py
+scripts/generate_avionics_diagram.py
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
